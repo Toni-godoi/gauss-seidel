@@ -1,1 +1,1 @@
-# gauss-seidel.py
+# gauss-seidel
